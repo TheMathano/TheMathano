@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Gaetano Chiocchetti
 
-<!--
-**tano2003-03/tano2003-03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's student in Mathematics at the University of Naples Federico II.
 
-Here are some ideas to get you started:
+## Areas of interest
+- Applied Mathematics and Statistics
+- Quantitative Analysis
+- Risk Management
+- Data Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+- Python
+- R
+- MATLAB
+- LaTeX
+
+## Currently learning
+- Python for statistical analysis
+- SQL and database management
+
+## Connect with me
+[LinkedIn](https://www.linkedin.com/in/gaetano-chiocchetti-5b0139452)
